@@ -1,6 +1,6 @@
 簡易的なロボットアームのURDFファイルの書き方  
 [ブラウザでURDFの記述と表示結果を試せるmymodelrobot]  (http://www.mymodelrobot.appspot.com/)
-![Screenshot from 2023-11-27 15-43-30](https://github.com/open-rdc/office_robot/assets/71487953/158e0668-0652-4f54-bba3-dd3aa281424a)
+![Screenshot from 2023-11-27 15-43-30](https://github.com/open-rdc/office_robot/assets/71487953/158e0668-0652-4f54-bba3-dd3aa281424a)  
 
 ```
 <?xml version="1.0"?>
