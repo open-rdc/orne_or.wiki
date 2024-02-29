@@ -16,6 +16,8 @@
 | 25 | SC-1040-A | -20000 | 20000 | -15787 | 15 | 8000 | 0 | 10000 | 0 | 5000 | 0 |
 | 26 | SC-1040-A | -20000 | 20000 | -4713 | 15 | 8000 | 0 | 10000 | 0 | 5000 | 0 |
 | 27 | SC-1040-A | -32000 | 32000 | 0 | 15 | 8000 | 0 | 10000 | 0 | 5000 | 0 |
+
+
 | ID | Version | Min Input Voltage | Max Input Voltage | Motro CW Ration | Motor CCW Ratio | Lock Detect Time | Lock Detect Power | Lock Detect Output | PWM Limit |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | 1.1.4.0 | 5500 | 18000 | 100 | 100 | 10 | 100 | 50 | 100 |
