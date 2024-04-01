@@ -90,6 +90,7 @@ cartographer_rosのdemo_backpack_2d.launchを使用する場合、backpack_2d.la
 例)<br>
 ```$ cp filename.pgm filename_for_costmap.pgm```
 
+GIMPを使用して、地図上の不必要な障害物の除去や異なる地図の合成などの編集をする。<br>
 
 ## waypoint manager
 
